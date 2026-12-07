@@ -4,14 +4,11 @@
   "seccoes": [
     {
       "titulo": "Apresentação",
-      "conteudo": "Texto de **exemplo** para MGF. Edite esta secção no Pages CMS.",
-      "imagem": ""
+      "conteudo": "Deixa ver se funciona"
     },
     {
       "titulo": "Informação prática",
-      "conteudo": "- Localização\n- Contactos\n- Horários\n\n> Pode adicionar, remover e reordenar secções.",
-      "imagem": ""
+      "conteudo": "- Localização\n- Contactos\n- Horários\n\n> Pode adicionar, remover e reordenar secções."
     }
-  ],
-  "ligacoes": []
+  ]
 }
