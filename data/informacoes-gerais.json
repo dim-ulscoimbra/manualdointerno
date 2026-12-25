@@ -10,18 +10,23 @@
       "titulo": "Conhecer a ULS de Coimbra",
       "slug": "locais",
       "resumo": "Informações relevantes sobre os locais da ULS de Coimbra",
-      "conteudo": "**Organização da ULS de Coimbra**\n\nA ULS de Coimbra é constituída por seis comunidades de saúde e oito unidades hospitalares\n\n**++Comunidades de Saúde++**\n\n1. Coimbra\n2. Cantanhede, Mira e Mealhada, Mortágua e Penacova\n3. Alvaiázere, Ansião, Castanheira de Pêra, Figueiró dos Vinhos e Pedrógão Grande\n4. Arganil, Góis, Oliveira do Hospital e Tábua\n5. Condeixa-a-Nova, Lousã, Miranda do Corvo, Penela, Vila Nova de Poiares\n6. Pampilhosa da Serra\n\n**++Unidades Hospitalares++**\n\n1. Hospitais da Universidade de Coimbra (HUC)\n2. Hospital Pediátrico de Coimbra (HPC)\n3. Hospital Geral (HG)\n4. Hospital Sobral Cid (HSC)\n5. Centro de Medicina de Reabilitação da Região Centro – Rovisco Pais (Tocha)\n6. Maternidade Bissaya Barreto (MBB) \n7. Maternidade Daniel de Matos (MDM)\n8. Hospital Arcebispo João Crisóstomo (Cantanhede)",
+      "conteudo": "**Organização da ULS de Coimbra**\n\nA ULS de Coimbra é constituída por seis comunidades de saúde e oito unidades hospitalares\n\n**++Comunidades de Saúde++**\n\n1. Coimbra\n2. Cantanhede, Mira e Mealhada, Mortágua e Penacova\n3. Alvaiázere, Ansião, Castanheira de Pêra, Figueiró dos Vinhos e Pedrógão Grande\n4. Arganil, Góis, Oliveira do Hospital e Tábua\n5. Condeixa-a-Nova, Lousã, Miranda do Corvo, Penela, Vila Nova de Poiares\n6. Pampilhosa da Serra\n\n**++Unidades Hospitalares++**\n\n1. Hospitais da Universidade de Coimbra (HUC)\n2. Hospital Pediátrico de Coimbra (HPC)\n3. Hospital Geral (HG) - Covões\n4. Hospital Sobral Cid (HSC)\n5. Centro de Medicina de Reabilitação da Região Centro – Rovisco Pais (Tocha)\n6. Maternidade Bissaya Barreto (MBB)\n7. Maternidade Daniel de Matos (MDM)\n8. Hospital Arcebispo João Crisóstomo (Cantanhede)",
       "ligacoes": [
         {
           "texto": "Como chegar a cada uma das unidades hospitalares da ULS de Coimbra?",
           "url": "https://www.ulscoimbra.min-saude.pt/como-chegar/"
         },
         {
-          "texto": "Onde se localiza cada um dos serviços?"
+          "texto": "Onde se localiza cada um dos serviços?",
+          "ficheiro": "media/Distribuicao_servicos_HUC.png"
         },
         {
           "texto": "Onde posso encontrar mais informações sobre cada um dos serviços?",
           "url": "https://www.ulscoimbra.min-saude.pt/servicos/"
+        },
+        {
+          "texto": "Onde posso encontrar outros locais úteis (cantina, bar, biblioteca...)?",
+          "ficheiro": "media/Outras_localizacoes_HUC.png"
         }
       ]
     },
