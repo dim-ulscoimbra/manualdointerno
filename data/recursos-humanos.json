@@ -1,17 +1,18 @@
 {
-  "titulo": "Recursos Humanos",
-  "resumo": "Faltas, férias, declarações e outros pedidos.",
+  "titulo": "Questões práticas do IFG",
+  "resumo": "Avaliação, férias, ausências e outras questões pertinentes",
   "seccoes": [
     {
-      "titulo": "Apresentação",
-      "conteudo": "Texto de **exemplo** para Recursos Humanos. Edite esta secção no Pages CMS.",
-      "imagem": ""
+      "titulo": "Avaliação",
+      "conteudo": "1\\. Estágios: \n\n- A avaliação de cada estágio é feita através da ficha de avaliação de estágio, que deverá ser preenchida e assinada no final do mesmo, pelo orientador de formação e assinada pelo diretor do respetivo serviço, sendo posteriormente entregue no secretariado do Internato Médico;\n- As classificações são feitas numa escala até 20 valores, devendo o interno atingir a classificação de 10 para obter aprovação ao bloco formativo;\n- A falta de aproveitamento num bloco formativo determina a necessidade da sua repetição, nos termos previstos no Regulamento do Internato Médico.\n\n2. Formações obrigatórias:\n\n- A classificação das formações é feita numa escala qualitativa, sendo o interno aprovado ao obter a classificação apto.\n- A falta de aprovação numa formação obriga a sua repetição, no limite de duas repetições.\n- A ausência numa ação de formação ou na avaliação da mesma, ainda que tempestiva e justificada, determina a falta de aproveitamento, obrigando o interno a repetir a mesma ação de formação.\n\n3. Cessação de contrato:\n\n- Caso o interno não consiga obter aprovação no estágio/formação, após o nº máximo de repetições admitido, o seu contrato cessa nos termos definidos legalmente."
     },
     {
-      "titulo": "Informação prática",
-      "conteudo": "- Localização\n- Contactos\n- Horários\n\n> Pode adicionar, remover e reordenar secções.",
-      "imagem": ""
+      "titulo": "Informação prática sobre ausências ao serviço",
+      "conteudo": "> Férias e ausências\n\n- Devem ser agendadas através do SISQUAL e sujeitas a aprovação dos serviços. \n- Caso seja o primeiro ano do teu vínculo contratual, tens direito a 20 dias úteis de férias.\n- Não poderá haver uma ausência superior a 10% dos dias de estágio, seja por férias ou outros motivos (greve, comissões gratuitas de serviços,...), com pena de não obter aprovação no estágio.\n- Apenas podem estar de férias, no máximo, simultaneamente e na mesma especialidade, ⅓ do número total de IFGs dessa especialidade.\n- Em caso de ausência por doença ou outro motivo que exija Certificado de Incapacidade Temporária, este deve ser entregue nos recursos humanos da ULS e deve ser comunicada a ausência ao diretor de serviço onde se encontra no momento. Quando implicar reposição de dias de estágio ou houver dúvidas dessa necessidade, deve ser comunicado à direção de internato médico.\n\n> Comissão Gratuita de Serviço\n\n- O IFG tem direito a 15 dias úteis de dispensa para comissões gratuitas de serviço.\n- O pedido deve ser feito na plataforma WebRh, colocando o nome da ação de formação, dias de realização da mesma e local, bem como o programa. Este pedido deverá ser feito com 20 dias de antecedência, para posterior aprovação pela direção do internato médico.\n- O diretor de serviço do local onde se encontra a realizar estágio no momento da formação tem de autorizar previamente ao pedido."
+    },
+    {
+      "titulo": "Pedidos de Rescisão de Contrato e Pedidos de Equivalência",
+      "conteudo": "> Pedidos de Rescisão de Contrato\n\nOs IFG que pretendam cessar as suas funções antes do final do ano devem dirigir esse pedido por escrito ao Presidente do Conselho de Administração da ULS.\n\n- Estes casos de rescisão antecipada acontecem sobretudo quando:\n  - O IFG pretende repetir a PNA \n  - Motivos de interesse público previstos na legislação\n\n- Caso este pedido seja feito antes de completar 6 meses de trabalho, o IFG tem de o fazer com antecedência mínima de 15 dias antes cessar funções. \n- Posteriormente aos 6 meses, tem de o fazer com antecedência de 30 dias úteis (artigo 303 da Lei n.º 35 de 2014, de 20 de Junho). \n- Os pedidos de rescisão de contrato são entregues no Departamento de Desenvolvimento de Pessoas (Recursos Humanos), que darão conhecimento ao Diretor do Internato Médico, sendo posteriormente autorizado (ou não) pela CRIM, que informará a ARS e ACSS.\n\n> Pedidos de Equivalência\n\n- Poderão ser solicitadas no 1º trimestre do ano civil as equivalências a blocos formativos ou ações de formação obrigatórias que tenham sido concluídas integralmente. \n  - Equivalência total - Caso o interno tenha completado o ano comum ou formação geral do Internato Médico com aproveitamento; \n  - Equivalência parcial - aos blocos formativos ou ações de formação obrigatórias realizadas nos 3 anos anteriores à data do pedido e que nos quais o médico interno tenha obtido aprovação na avaliação; \n  - apenas será dada a equivalência aos estágio de Cuidados de Saúde Primários, Pediatria, Medicina Interna e Cirurgia Geral. Para obter equivalência no estágio de Medicina Interna e Cirurgia geral a duração dos mesmos deve ser 4 meses e 3 meses, respectivamente, realizados na totalidade nos serviços em questão."
     }
-  ],
-  "ligacoes": []
+  ]
 }
