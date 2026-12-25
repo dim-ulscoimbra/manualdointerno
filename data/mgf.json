@@ -1,10 +1,9 @@
 {
-  "titulo": "MGF",
-  "resumo": "Medicina Geral e Familiar: estágios, unidades e orientações.",
+  "titulo": "IFG - Estágio de Cuidados de Saúde Primários",
+  "resumo": "Cuidados de Saúde Primários: estágios, unidades e orientações.",
   "seccoes": [
     {
-      "titulo": "Apresentação",
-      "conteudo": "Deixa ver se funciona"
+      "titulo": "Apresentação"
     },
     {
       "titulo": "Informação prática",
