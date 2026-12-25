@@ -4,7 +4,12 @@
       "titulo": "Acolhimento",
       "slug": "acolhimento",
       "resumo": "Tudo o que precisas de saber nos primeiros dias.",
-      "conteudo": "## Bem-vindo à maior ULS do país!\n\nOs primeiros dias de estágio podem ser os mais desafiantes. Neste Manual podes encontrar informações sobre o local onde te dirigir, contactos úteis e horários de referência. \n\nDeves trazer sempre contigo:\n\n- Cartão de Identificação da ULS de Coimbra;\n- Cartão da Ordem dos Médicos;\n- Bata (no caso dos estágios nos Cuidados de Saúde Primários) e/ou casaco;\n- Estetoscópico e/ou outro material necessário para tua prática clínica.\n\nE não te esqueças de registar a tua assiduidade no SISQUAL, quando chegas ao serviço e quando sais!",
+      "conteudo": "## Bem-vindo à maior ULS do país!\n\nOs primeiros dias de estágio podem ser os mais desafiantes. Neste Manual podes encontrar informações sobre o local onde te dirigir, contactos úteis e horários de referência. \n\nDeves trazer sempre contigo:\n\n- Cartão de Identificação da ULS de Coimbra;\n- Cartão da Ordem dos Médicos;\n- Bata (no caso dos estágios nos Cuidados de Saúde Primários) e/ou casaco;\n- Estetoscópico e/ou outro material necessário para tua prática clínica.\n\nE não te esqueças de registar a tua assiduidade, quando chegas ao serviço e quando sais!"
+    },
+    {
+      "titulo": "Conhecer a ULS de Coimbra",
+      "slug": "locais",
+      "resumo": "Informações relevantes sobre os locais da ULS de Coimbra",
       "ligacoes": [
         {
           "texto": "Como chegar a cada uma das unidades hospitalares da ULS de Coimbra?",
@@ -13,10 +18,35 @@
       ]
     },
     {
+      "titulo": "Assiduidade",
+      "slug": "assiduidade",
+      "resumo": "Tudo o que precisas de saber para registar a tua assiduidade.",
+      "ligacoes": [
+        {
+          "texto": "Como registar assiduidade com cartão no hospital?",
+          "url": "https://snspt-my.sharepoint.com/:v:/g/personal/14455_ulscoimbra_min-saude_pt/EfAMob5KIg1HnZZjRSGV7VUBb1NZuPT31hHcMBFbatZN4w?e=A0w3JY"
+        },
+        {
+          "texto": "Como registar a assiduidade sem cartão no hospital?",
+          "url": "https://snspt-my.sharepoint.com/:v:/g/personal/14455_ulscoimbra_min-saude_pt/EaBA1js8STxJnpj7DP4I_r8BHSxorL4o7CgJsc6hMx3RZQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=aSqEfQ"
+        },
+        {
+          "texto": "Como posso monitorizar a minha assiduidade e registar as observações através da App?",
+          "url": "https://snspt-my.sharepoint.com/personal/14455_ulscoimbra_min-saude_pt/_layouts/15/stream.aspx?id=%2Fpersonal%2F14455_ulscoimbra_min-saude_pt%2FDocuments%2FSISQUAL+-+V%C3%ADdeos%2FSISQUAL+-+Instala%C3%A7%C3%A3o+App.mp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&ga=1&share=cQp3r6KRHT5mTJuPAEJVUi_JEgUDBteRTLFUHakFJuQby1mOHQ&referrer=StreamWebApp.Web&referrerScenario=AddressBarCopied.view.0901376f-4e27-4288-bd7d-636ccf0c3c93"
+        }
+      ]
+    },
+    {
       "titulo": "Contactos úteis",
       "slug": "contactos-uteis",
       "resumo": "Telefones e emails de referência.",
-      "conteudo": "Deixamos-te aqui alguns contactos úteis:\n\n1. Comissão de Internos da ULS de Coimbra: \n2. Direção do Internato: [direcaointernato@ulscoimbra.min-saude.pt](mailto:direcaointernato@ulscoimbra.min-saude.pt) \n3. Recursos Humanos: [rhumanos@ulscoimbra.min-saude.pt](mailto:rhumanos@ulscoimbra.min-saude.pt) \n4. Informática: [informatica@ulscoimbra.min-saude.pt](mailto:informatica@ulscoimbra.min-saude.pt)"
+      "conteudo": "Deixamos-te aqui alguns contactos úteis:\n\n1. Comissão de Internos da ULS de Coimbra: \n2. Direção do Internato: [direcaointernato@ulscoimbra.min-saude.pt](mailto:direcaointernato@ulscoimbra.min-saude.pt) \n3. Departamento de Desenvolvimento de Pessoas (Recursos Humanos): [rhumanos@ulscoimbra.min-saude.pt](mailto:rhumanos@ulscoimbra.min-saude.pt) \n4. Informática: [informatica@ulscoimbra.min-saude.pt](mailto:informatica@ulscoimbra.min-saude.pt)",
+      "ligacoes": [
+        {
+          "texto": "Outros contactos gerais",
+          "url": "https://www.ulscoimbra.min-saude.pt/contactos/"
+        }
+      ]
     },
     {
       "titulo": "Legislação em vigor",
