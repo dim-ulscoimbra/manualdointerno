@@ -3,11 +3,12 @@
   "resumo": "Cuidados de Saúde Primários: estágios, unidades e orientações.",
   "seccoes": [
     {
-      "titulo": "Apresentação"
+      "titulo": "Apresentação",
+      "conteudo": "Este estágio tem a duração de 3 Meses e inclui os estágios de Medicina Geral e Familiar e Saúde Pública, tendo este último a duração de 15 dias."
     },
     {
       "titulo": "Informação prática",
-      "conteudo": "- Localização\n- Contactos\n- Horários\n\n> Pode adicionar, remover e reordenar secções."
+      "conteudo": "- Localização\n\nNo primeiro dia do estágio de Medicina Geral e Familiar, deves dirigir-te à unidade que te foi atribuída.\n\n- Contactos\n- Horários\n\n> Pode adicionar, remover e reordenar secções."
     }
   ]
 }
