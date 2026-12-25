@@ -4,7 +4,7 @@
       "titulo": "Acolhimento",
       "slug": "acolhimento",
       "resumo": "Tudo o que precisas de saber nos primeiros dias.",
-      "conteudo": "## Bem-vindo à maior ULS do país!\n\nOs primeiros dias de estágio podem ser os mais desafiantes. Neste Manual podes encontrar informações sobre o local onde te dirigir, contactos úteis e horários de referência. \n\nDeves trazer sempre contigo:\n\n- Cartão de Identificação da ULS de Coimbra;\n- Cartão da Ordem dos Médicos;\n- Bata (no caso dos estágios nos Cuidados de Saúde Primários) e/ou casaco;\n- Estetoscópico e/ou outro material necessário para tua prática clínica.\n\nE não te esqueças de registar a tua assiduidade, quando chegas ao serviço e quando sais!"
+      "conteudo": "## Bem-vindo à ULS de Coimbra!\n\nOs primeiros dias de estágio podem ser os mais desafiantes, mas estamos aqui para te ajudar a sentires-te menos perdido. \n\nNeste Manual podes encontrar informações sobre o local onde te dirigir, contactos úteis e horários de referência. \n\nDeves trazer sempre contigo:\n\n- Cartão de Identificação da ULS de Coimbra;\n- Cartão da Ordem dos Médicos;\n- Bata (no caso dos estágios nos Cuidados de Saúde Primários) e/ou casaco;\n- Estetoscópico e/ou outro material necessário para tua prática clínica.\n\nE não te esqueças de registar a tua assiduidade, quando chegas ao serviço e quando sais!"
     },
     {
       "titulo": "Conhecer a ULS de Coimbra",
@@ -18,8 +18,7 @@
         },
         {
           "texto": "Onde se localiza cada um dos serviços?",
-          "url": "https://drive.google.com/file/d/1IZJBhYw-RiUNjWZu8ftn1mSDrCm1SMLj/view?usp=sharing",
-          "ficheiro": "media/Distribuicao_servicos_HUC.png"
+          "url": "https://drive.google.com/file/d/12P5I51jMXzlqiJGNC9AEu_Hls-yLwfiR/view?usp=sharing"
         },
         {
           "texto": "Onde posso encontrar mais informações sobre cada um dos serviços?",
@@ -27,8 +26,7 @@
         },
         {
           "texto": "Onde posso encontrar outros locais úteis (cantina, bar, biblioteca...)?",
-          "url": "https://drive.google.com/file/d/1EPpratmDVuzZsr5wrh6hzjPfroA0Sxjt/view?usp=sharing",
-          "ficheiro": "media/Outras_localizacoes_HUC.png"
+          "url": "https://drive.google.com/file/d/1U_q7rFQkpQtmTCOGwVkaEN6Ep3WRf3ct/view?usp=sharing"
         }
       ]
     },
@@ -64,10 +62,10 @@
       ]
     },
     {
-      "titulo": "Legislação em vigor",
-      "slug": "regulamentos",
-      "resumo": "Normas e documentos de consulta.",
-      "conteudo": "> Legislação em vigor sobre o Internato Médico\n\nPortaria nº 79/2018 - Regulamento do Internato Médico\n\nDecreto de Lei nº 13/2018 - Regime Jurídico do Internato Médico\n\nLei 34/2018 - Alteração ao Regime Jurídico do Internato Médico\n\nPortaria 268/2018 - Definição do programa formativo da Formação Geral\n\nPortaria 337/2018- Alteração ao programa formativo da Formação Geral.\n\nO internato médico é gerido e coordenado pela Administração Central do Sistema de Saúde (ACSS), havendo diversos órgãos e serviços que colaboram com a mesma.",
+      "titulo": "Legislação e órgãos responsáveis",
+      "slug": "legislacao",
+      "resumo": "Aqui podes consultar a principal legislação em vigor sobre o Internato Médico, bem como saber um pouco mais sobre os órgãos relacionados com o internato.",
+      "conteudo": "> Legislação em vigor sobre o Internato Médico\n\n**Regulamento do Internato Médico -** Portaria n.º 79/2018, de 19 de março\n\n**Regime Jurídico do Internato Médico** - Decreto de Lei nº 13/2018, de 26 de fevereiro\n\n- Alterações ao Regime Jurídico do Internato Médico:\n  - Lei n.º 34/2018, de 19 de julho\n  - Lei n.º 75-B/2020, de 31 de dezembro\n  - Decreto-Lei n.º 46/2025, de 27 de março (regime remuneratório)\n\n**Programa formativo da Formação Geral** - Portaria n.º 268/2018, de 21 de setembro\n\n- Alteração ao programa formativo da Formação Geral:\n  - Portaria n.º 337/2018, de 28 de dezembro\n\n**Programas formativos da Formação Específica:**\n\n> Órgãos e Serviços relacionados com o Internato médico\n\nO internato médico é gerido e coordenado pela Administração Central do Sistema de Saúde (ACSS), havendo diversos órgãos e serviços que colaboram com a mesma.",
       "ligacoes": [
         {
           "texto": "ADMINISTRAÇÃO CENTRAL DO SISTEMA DE SAÚDE (ACSS)",
